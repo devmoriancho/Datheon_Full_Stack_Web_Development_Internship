@@ -18,7 +18,7 @@ export default function HomeHero({ onViewChange }: HomeHeroProps) {
       </h1>
 
       <p className="text-xl md:text-2xl font-bold text-[var(--foreground)] opacity-90 max-w-2xl mb-4">
-        Junior Frontend Developer and IT Infrastructure Specialist
+        Full-Stack Software Engineer
       </p>
 
       <p className="text-base md:text-lg text-[var(--foreground)] opacity-70 max-w-2xl mb-10 leading-relaxed">

@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Parkolwa.Vincent | Portfolio",
-  description: "Junior Frontend Developer and IT Infrastructure Specialist",
+  title: "Parkolwa Vincent | Full-Stack Software Engineer",
+  description: "Full-Stack Software Engineer",
 };
 
 export default function RootLayout({

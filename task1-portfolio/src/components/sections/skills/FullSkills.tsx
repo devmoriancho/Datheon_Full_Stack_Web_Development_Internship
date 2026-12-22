@@ -3,16 +3,19 @@
 export default function FullSkills() {
   const skillCategories = [
     {
-      title: "Frontend Engineering",
+      title: "Software Engineering",
       description:
         "Building responsive, type safe, and high speed client side user interfaces.",
       items: [
         "React",
         "Next.js",
+        "Node.js",
         "TypeScript",
         "JavaScript (ES6+)",
         "Tailwind CSS",
         "Vite",
+        "Zustand",
+        "REST APIs",
         "HTML5 and CSS3",
         "Framer Motion",
       ],
